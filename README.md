@@ -101,7 +101,7 @@ The lab then built a **key chain** and applied it to the interface — and the r
            key-chain eigrp 1 cisco          key-chain eigrp 1 cisco
 ```
 
-> 📷 Add your screenshot: `![Topology](images/topology.png)`
+![Topology](images/topology.png)
 
 ### 📋 Addressing (from the outputs)
 
